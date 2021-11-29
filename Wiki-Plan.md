@@ -1,1 +1,1 @@
-Welcome to deployment! Here is where will have the layout and plan for the deployment of our project. 
+Welcome to deployment! Here is where will have the layout and plan for the deployment of our project. Firstly, we need an equipment for a platform of where we can deploy. We will be using Raspberry Pi, as a hardware tool for the deployment process to run our code and create software updates to our website.
