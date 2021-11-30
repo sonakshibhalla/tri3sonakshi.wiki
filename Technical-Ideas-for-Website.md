@@ -1,1 +1,24 @@
-1. 
+
+1. relaxation tab
+* satisfying links to videos
+* recent articles about mental health API
+2. interactive homepage with links to different areas on website
+* animations with title
+* random quote generator
+3. study hall
+* links to helpful videos for each subject
+* study guides
+4. advice page
+database with advice from previous del norte students
+specific advice for classes
+A chat/feedback  column
+Have multiple chats, where people can talk to others
+Shares thoughts and ideas based on what they like about our website and what can be improve
+Mood of the day
+Create a column, where there is a description for the mood and the related emoji/picture
+Add colors and different fonts for more creativity
+Videos about motivation and school
+Connect users to educational and motivational videos
+A platform for inspiration
+API Data of stress relief apps
+Keep a running tally of stress relief apps
