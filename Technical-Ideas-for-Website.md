@@ -1,12 +1,14 @@
 
 1. relaxation tab
 * satisfying links to videos
+<br>
 
 2. recent articles about mental health API
 <br>
 
 3. interactive homepage with links to different areas on website
 * animations with title
+<br>
 
 4. random quote generator
 <br>
