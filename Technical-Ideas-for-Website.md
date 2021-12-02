@@ -40,3 +40,13 @@
 
 10. API Data of stress relief apps
 * Keep a running tally of stress relief apps
+<br>
+
+11. Movie List (board range of list)
+* API data for the type of genre and topic that the user wants to look for
+<br>
+
+12. Conclusion of the Day
+* How the user feels, where then they can put response
+
+
