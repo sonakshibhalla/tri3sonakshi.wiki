@@ -1,1 +1,3 @@
-Our website is supposed to be a page with a lot of student resources, with links to articles and videos, separated by section/topic. The goal is to provide students of Del Norte and other schools with help in finding ways to relieve stress, how to study, etc, as well as a tab on how to help other people. This includes mentoring other students, as well as links to places where you can volunteer to better a community.
+Color Scheme - Purple & Blue
+Navbar - Blue with borderless buttons, until the page that it is on is selected
+Borderless tables with images and links, as well as a summary of what each link leads to and what it helps with.
