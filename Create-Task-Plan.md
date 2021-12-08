@@ -21,3 +21,5 @@ I believe that we create a pseudocode where we can add a search bar for the user
 <br>
 
 ## Sonakshi's Ideas
+- I would like to do something around different color wheels, similar to the color code lab that we did last trimester. I want to have different buttons and interactive elements on the page where the background color changes, as well as the color tint on images. This would require me to do more research on loops and iteration, so I could implement the technical ideas I have planned. 
+- Another idea would be to create a very simple version of a video game, with a character that can move through obstacles in a basic fashion. This idea might be more complex than the first one. 
