@@ -5,8 +5,7 @@
 Our Create Task for the AP Exam can be about study motivation and prioritizing the goals that can be set to gain the motivation to learn and succeed. 
 
 ## Khushi's Ideas
-- I believe that we create a pseudocode where we can add a search bar for the user, which asks what motivates them to accomplish their goals each day. Then, with an if and else statement, we can give suggestions with pictures and/or videos that can help the user to dive in to resources they can find beneficial. 
-- Also, with the help of the RGB values users can add colors to the list of goals they have made with a color pattern/trend for themselves to see their priorities more clearly. 
+I believe that we create a pseudocode where we can add a search bar for the user, which asks what motivates them to accomplish their goals each day. Then, with an if and else statement, we can give suggestions with pictures and/or videos that can help the user to dive in to resources they can find beneficial. Also, with the help of the RGB values users can add colors to the list of goals they have made with a color pattern/trend for themselves to see their priorities more clearly. 
 
 <br>
 
@@ -18,6 +17,8 @@ Our Create Task for the AP Exam can be about study motivation and prioritizing t
 <br>
 
 ## Punnu's Ideas
+- Something similar to the TPT presentations this Tuesday; take some inputs and and do some kind of computing with them. E.g.: Take some numbers, throwout outliers, and take the average, median, mode, etc. Might be able to make some kind of graph with the data as well
+- A use case in our website could be with things like daily checkups. If you enter your data into the website, you could get a graph of your data back at the end of the week.
 
 <br>
 
