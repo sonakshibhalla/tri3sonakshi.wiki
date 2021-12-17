@@ -3,7 +3,11 @@ Welcome to deployment! Here is where will have the layout and plan for the deplo
 Deployment + Update Process:
 
  pi@khushipi:~$ cd <tri2turtles>
+
  pi@khushipi:~$ git pull
+
  pi@khushipi:~$ source <virtual-environment>/home/activate
+
  pi@khushipi:~$ pip install -r requirements.txt
+
  pi@khushipi:~$ sudo systemctl restart <resources>.service
