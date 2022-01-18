@@ -1,0 +1,39 @@
+- Binary: a number system that has two values of 0's and 1's
+- Hexadecimal: a number system with the base 16 which can be used to write large binary numbers in a few digits
+- Bit: a binary digit that is the smallest increment of data on a computer. Bits can hold only one of two values (0 or 1)
+- Nibble: A nibble is four binary digits or half of an eight-bit byte. It can also be represented by one hexadecimal digit
+- Byte: A group of binary digits operated as a unit (usually eight bits is a byte)
+- Data: Data is information that has been translated into a from that is more efficient for movement or processing in the computer
+- Data Abstraction: when you take a large piece of complex data and simplify it 
+- Lossless Compression: when you compress the file, and the quality of the data does not change. It can be used for text, sound, and images. 
+- Lossy Compression: This reduces the file size a lot more than lossless compression and removed redundant information which can change the quality. This can be audio, videos, and images.
+- Metadata: Metadata is information about the data (examples: picture date, where the picture was taken, etc.)
+- Parallel Computing: Computing where several processes work on a larger and complex problem by breaking down the problem into simpler and smaller parts where each computer works on a different part
+- Distributed Computing: A system where there are multiple software components that are on multiple computers, but they still run under and for a single system
+- Protocol: a set of rules that determines how pieces of data are transmitted between different devices in the same network. Overall, it allows connected devices to communicate with each other even if their structures are different
+- TCP/IP: TCP/IP stands for Transmission Control Protocol/Internet Protocol. It is a set of standardized rules that allows computers to communicate on the same certain network
+- HTTP: HyperText Transfer Protocol - this is used to exchange files on the internet and runs on top of the TCP/IP Protocols as well
+- GET: This is a command that is used to download files from a computer 
+- POST: This stands for a Power On Self Test and is the diagnostic testing sequence that a computer works towards to make sure the hardware is working correctly (for example, it can determine if the computer keyboard and disk drives are working)
+- Library: A library is a collection of resources that is used by computer programs (this can include code and templates that are pre-written)
+- Dependencies: this is like coupling two functions, where one object uses the function of another object. It is also a service or component that the team needs in order to deliver functionality to their customer but something they can not create for themselves
+- Import: Import is used to use data that is produced by another application and it coverts the file into the format that can be used by the application that it is trying to be used on
+- Web APIs: API stands for Application Programming Interface and is a set of definitions and protocols for building and integrating application software for a web server or a web browser
+- REST: This stands for Representational State Transfer and it is a software that takes advantage of the technologies and protocols of the internet  which are referred to by things like URL web addresses
+- FETCH: Fetch is the retrieval of data by a software program, script, or hardware device where it is moved to an alternate source. It is basically getting data to use the data somewhere else
+- Async: this is referring to the different processes that are independent and do not operate with other functions
+- Request: a request is a message sent between objects 
+- Response: a response to the message or request sent by the other objects
+- Blueprints:  a blueprint is something that you use to re-organize all of your files and can also be used as an organizer of your applications
+- MVC: This stands for a Model View Controller and is a pattern in software that is used to implement user interfaces, data, and controlling logic. It separates logic and the display
+- Code Sequence: A sequence is a logical structure of algorithm or programs that help the code rune in the specific and correct order so that the instructions can be run in a way that allows the algorithm to work
+- Functions: These are pieces of codes that help accomplish a specific task
+- Procedural Abstraction: When we write code sections or segments which are generalized by having parameters and encapsulates a bundle of different program statements
+- OOP: This stands for Object Orientated Programming and is a model that organized software design around data or objects rather than functions and logic
+- Class: Class is a blueprint or definition of an object and defines the attributes (variables) and methods (procedures and functions)
+- Attributes: An attribute is a changeable property or characteristic of some components in a program that can be set to different values in the program to run the code 
+- Method: A method is a programmed procedure that is defined as part of a class and included in any object of that class. A class can have more than one method and a method can be reused in multiple objects
+- Objects: An object is an abstract data type and us a collection of properties. An object has a state (data) and a behavior (which is defined in the code)
+- CRUD: CRUD is used for databases and refer to the four functions that are considered necessary to implement a strong storage application (create, read, update, and delete)
+- Sort: Sorting is when you arrange an ordered sequence. For example, a sorting algorithm puts element of a list into a specific order
+- Search-Linear: A linear search is the simplest method of search a data set and is done by starting at the beginning of the data set and examines each set of data until the match is made
