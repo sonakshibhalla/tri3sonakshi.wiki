@@ -1,0 +1,6 @@
+- Binary/Hexadecimal, Bit, Nibble, Byte
+     - Binary - number system of base 2: 0 & 1
+     - Hex - number system of base 16: 0-9, A-F
+     - Bit - one place in the Binary number system; can be 0 or 1
+     - Nibble - collection of 4 bytes
+     -  Byte - collection of 8 bytes
