@@ -4,3 +4,9 @@
      - Bit - one place in the Binary number system; can be 0 or 1
      - Nibble - collection of 4 bytes
      -  Byte - collection of 8 bytes
+- Data, Data Abstraction
+     - Data - the raw numbers gathered from a variety of sources
+     - Abstraction - removing the inner workings of a function from view, to present only the actual function of the program
+- Lossless/Lossy Compression
+     - Compression - A way to crush together data into smaller sizes of information
+       
