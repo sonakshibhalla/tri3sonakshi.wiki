@@ -11,3 +11,5 @@ Deployment + Update Process:
  pi@khushipi:~$ pip install -r requirements.txt
 
  pi@khushipi:~$ sudo systemctl restart resources.service
+
+Website: dnhsresources.cf
