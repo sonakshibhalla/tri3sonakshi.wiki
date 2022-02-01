@@ -18,7 +18,7 @@
 * study guides
 <br>
 
-- [ ] 6. advice page
+ - [x] 6. advice page
 * database with advice from previous del norte students
 * specific advice for classes
 <br>
@@ -28,7 +28,7 @@
 * Shares thoughts and ideas based on what they like about our website and what can be improve
 <br>
 
-- [ ] 8. Mood of the day
+- [x] 8. Mood of the day
 * Create a column, where there is a description for the mood and the related emoji/picture
 * Add colors and different fonts for more creativity
 <br>
