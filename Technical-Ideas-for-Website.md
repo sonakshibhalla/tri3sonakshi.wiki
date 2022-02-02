@@ -23,7 +23,7 @@
 * specific advice for classes
 <br>
 
-- [ ] 7. A chat/feedback  column (gigi and Khushi)
+- [ ] 7. A chat/feedback  column (gigi)
 * Have multiple chats, where people can talk to others
 * Shares thoughts and ideas based on what they like about our website and what can be improve
 <br>
@@ -42,7 +42,7 @@
 * Keep a running tally of stress relief apps
 <br>
 
-- [ ] 11. Movie List (board range of list)
+- [x] 11. Movie List (board range of list)
 * API data for the type of genre and topic that the user wants to look for
 <br>
 
