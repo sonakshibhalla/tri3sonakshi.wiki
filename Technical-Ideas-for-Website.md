@@ -10,10 +10,10 @@
 * animations with title
 <br>
 
-- [ ] 4. random quote generator
+- [x] 4. random quote generator
 <br>
 
-- [ ] 5. study hall
+- [x] 5. study hall
 * links to helpful videos for each subject
 * study guides
 <br>
