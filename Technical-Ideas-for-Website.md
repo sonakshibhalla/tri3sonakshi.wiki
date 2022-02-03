@@ -6,7 +6,7 @@
 - [ ] 2. recent articles about mental health API (Neha)
 <br>
 
-- [ ] 3. interactive homepage with links to different areas on website
+- [ ] 3. interactive homepage with links to different areas on website (Gigi)
 * animations with title
 <br>
 
@@ -23,7 +23,7 @@
 * specific advice for classes
 <br>
 
-- [ ] 7. A chat/feedback  column (gigi)
+- [ ] 7. A chat/feedback  column 
 * Have multiple chats, where people can talk to others
 * Shares thoughts and ideas based on what they like about our website and what can be improve
 <br>
@@ -33,7 +33,7 @@
 * Add colors and different fonts for more creativity
 <br>
 
-- [ ] 9. Videos about motivation and school
+- [ ] 9. Videos about motivation and school (Christina)
 * Connect users to educational and motivational videos
 * A platform for inspiration
 <br>
