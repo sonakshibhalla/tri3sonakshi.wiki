@@ -6,7 +6,7 @@
      -  Byte - collection of 8 bytes
 - Data, Data Abstraction
      - Data - the raw numbers gathered from a variety of sources
-     - Abstraction - removing the inner workings of a function from view, to present only the actual function of the program
+     - Data Abstraction - the information that is vague, where we don't necessarily need to know the exact variable but know the functions of the variable. (Ex: def_print in python comes up automictically, the registered variable in the computer system)
 - Lossless/Lossy Compression
      - Compression - A way to crush together data into smaller sizes of information
      - Lossy - removes data deemed unnecessary by the algorithm to reduce file size at the cost of data/image quality; unable to restore back to original data/image quality
