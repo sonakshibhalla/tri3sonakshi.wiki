@@ -6,8 +6,8 @@
 - [ ] 2. recent articles about mental health API (Neha)
 <br>
 
-- [ ] 3. interactive homepage with links to different areas on website (Gigi)
-* animations with title
+- [ ] 3. interactive homepage with links to different areas on website
+* animations with title (Gigi)
 <br>
 
 - [x] 4. random quote generator
