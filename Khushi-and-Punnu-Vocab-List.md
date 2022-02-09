@@ -40,6 +40,7 @@
      - Includes the big picture of what the plan is to code and can be graphical
 - MVC: Model, View, Controller
      - What IntelliJ does by being able to create variables and lists that would further create sub-variables that code for a certain a function the coder would want.
+     - Examples: Model (database or API), View(html), Controller(python)
 - Code Sequence, Procedures/Functions, Procedural Abstraction
      - Code Sequence: an order for the functions in code to run with order
      - Procedures/Functions: a command given to the code and uses a parameter
