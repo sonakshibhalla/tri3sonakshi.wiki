@@ -3,11 +3,11 @@
 * satisfying links to videos
 <br>
 
-- [ ] 2. recent articles about mental health API (Neha)
+- [x] 2. recent articles about mental health API (Neha)
 <br>
 
 - [ ] 3. interactive homepage with links to different areas on website
-* animations with title (Gigi)
+- [x] - animations with title (Gigi)
 <br>
 
 - [x] 4. random quote generator
@@ -33,7 +33,7 @@
 * Add colors and different fonts for more creativity
 <br>
 
-- [ ] 9. Videos about motivation and school (Christina)
+- [x] 9. Videos about motivation and school (Christina)
 * Connect users to educational and motivational videos
 * A platform for inspiration
 <br>
