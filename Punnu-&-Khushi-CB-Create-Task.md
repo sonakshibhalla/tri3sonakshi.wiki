@@ -17,7 +17,7 @@ Our project will a mean, median, mode, and range game. The PBL feature of our Cr
 | --------------- | --------------- | --------------- |
 | Iteration, Selection, and Sequencing | Using python, we made the code from a [website](https://codehs.com/tutorial/david/sample-a-csp-performance-task-1)  | Math quiz game from stress relief |
 | Input from User | Users get to input the numbers they would like to use, by a submission box. | Math Quiz game |
-| Collection Type | Using an Math Api | Math helps exercise the brain, therefore if the users would like to challenge themselves and try out a math game as a break from the math assignments. |
+| Collection Type | Using an Math API | Math helps exercise the brain, therefore if the users would like to challenge themselves and try out a math game as a break from the math assignments. |
 | Program's Intended Purpose | Used parameters for mean, median, and mode. | Math Quiz game |
 
 ## [Code for Create Task Project](https://github.com/sonakshibhalla/tri2_turtles.github.io/commit/374fcb1c7469dcdf719072bddeaef3d168ea2c90)
