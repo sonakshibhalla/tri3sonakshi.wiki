@@ -1,5 +1,8 @@
 
 ## Brainstorm Ideas:
+- use code from previous projects
+- have a mean, median, mode, and range game
+- create an API related to PBL and the math game
 
 
 
