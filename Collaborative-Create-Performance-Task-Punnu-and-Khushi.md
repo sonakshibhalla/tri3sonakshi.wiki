@@ -1,9 +1,3 @@
-Starts a while True loop
-
-Takes user input to add items to a list until no longer desired (by the user)
-
-Iterates through the list and prints the list items
-
 
 ## Brainstorm Ideas:
 - use the code from the previous projects
@@ -18,3 +12,14 @@ Final Evaluation: Our project will a mean, median, mode, and range game. The PBL
 | Input from User | Users get to input the numbers they would like to use, by a submission box. | Math Quiz game |
 | Collection Type | Using an Math Api | Math helps exercise the brain, therefore if the users would like to challenge themselves and try out a math game as a break from the math assignments. |
 | Program's Intended Purpose | Used parameters for mean, median, and mode. | Math Quiz game |
+
+
+
+
+
+Notes: 
+Starts a while True loop
+
+Takes user input to add items to a list until no longer desired (by the user)
+
+Iterates through the list and prints the list items
