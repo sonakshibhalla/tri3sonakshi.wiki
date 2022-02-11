@@ -20,4 +20,4 @@ Our project will a mean, median, mode, and range game. The PBL feature of our Cr
 | Collection Type | Using an Math Api | Math helps exercise the brain, therefore if the users would like to challenge themselves and try out a math game as a break from the math assignments. |
 | Program's Intended Purpose | Used parameters for mean, median, and mode. | Math Quiz game |
 
-## [Work on Create Task Project](https://github.com/sonakshibhalla/tri2_turtles.github.io/commit/374fcb1c7469dcdf719072bddeaef3d168ea2c90)
+## [Code for Create Task Project](https://github.com/sonakshibhalla/tri2_turtles.github.io/commit/374fcb1c7469dcdf719072bddeaef3d168ea2c90)
