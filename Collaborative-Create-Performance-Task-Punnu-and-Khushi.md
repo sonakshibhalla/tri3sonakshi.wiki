@@ -1,6 +1,6 @@
 
 ## Brainstorm Ideas:
-- use the code from the previous projects
+
 
 
 Final Evaluation: Our project will a mean, median, mode, and range game. The PBL feature of our Create Task will be a math API, that gives the month and date of an event that occurs. The math game quiz, will be starting with a user input by the user's choice of numbers. Then, there would be an automated answer that gives the mean, median, and mode for the the numbers that the user has inputted. 
