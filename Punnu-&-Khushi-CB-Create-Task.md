@@ -16,8 +16,8 @@ Our project will a mean, median, mode, and range game. The PBL feature of our Cr
 | Required Ideas  | Code Implementation | PBL |
 | --------------- | --------------- | --------------- |
 | Iteration | Using python, we made the code from a [website](https://codehs.com/tutorial/david/sample-a-csp-performance-task-1)  | Math quiz game from stress relief |
-| Selection | 
-| Sequencing | 
+| Selection | Procedure named OR() called inside of the while loop several times.| Used to simplify the look of the loop, and reduce some typing. |
+| Sequencing | If, elif, else statements to check the input's str value|
 | Input from User | Users get to input the numbers they would like to use, by a submission box. | Math Quiz game |
 | Collection Type | Using an Math API | Math helps exercise the brain, therefore if the users would like to challenge themselves and try out a math game as a break from the math assignments. |
 | Program's Intended Purpose | Used parameters for mean, median, and mode. | Math Quiz game |
