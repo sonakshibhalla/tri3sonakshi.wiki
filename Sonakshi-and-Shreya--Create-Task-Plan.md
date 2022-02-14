@@ -14,7 +14,8 @@ In regards to our code, we will mostly have Javascript functions and dictionarie
 | Iteration | - we are using iteration in our create task by repeating the same process for each question within our function that calls the question based on its ID. This will also help us in revealing the end output and response that will let the user know how their mental state is.|
 | Sequencing | - program will follow a logical order based on the questions and answers |
 | Selection | - program will only run with answering all the questions and click submit button|
-| Procedure with Input and Output| - we will create a function that is used to loop the process of answering a question for each text question we provide; the function is called at the very end with the parameter being the id that we set for each question|
+| Procedure with Input and Output| - we will create a function that is used to loop the process of answering a question for each text question we provide |
+| Parameters | - the function is called at the very end with the parameter being the id that we set for each question |
 
 
 
