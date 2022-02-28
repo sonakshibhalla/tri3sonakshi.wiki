@@ -10,8 +10,7 @@ Our project will be a program that takes numbers in sequentially, and outputs th
 | Sequencing | if-elif-else statements (sequence section) to input() |
 | Selection | if-elif-else statements (sequence section) & try: except: statements for int(input()) |
 | Iteration | for loop (for x in numList) to print numList as a sequence of numbers (no brackets or commas) |
-| Output | List: num1 num2 num3 etc.; 
-Mean: num; Median: num; Mode: num; & Range: num
+| Output | List: num1 num2 num3 etc. <br> Mean: num <br> Median: num <br> Mode: num <br> Range: num
 
 ## Links:
 ### [Repl](https://replit.com/@LordPotashmallo/CBCreateTask)
