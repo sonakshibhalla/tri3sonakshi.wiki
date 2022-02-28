@@ -1,8 +1,8 @@
 ## [Brainstorm Ideas](https://github.com/sonakshibhalla/tri2_turtles.github.io/wiki/Collaborative-Create-Performance-Task-Punnu-and-Khushi#brainstorm-ideas)
 ## Final Evaluation: 
 Our project will be a program that takes numbers in sequentially, and outputs the list back. If the user wishes so, the program will also output the mean, median, mode, and range of the list. The PBL feature is a website that has a replit embed of the above project.
-## [Video](https://user-images.githubusercontent.com/89180494/155915919-f8ac501d-b33d-439d-ba4d-f182e6cb2883.mp4)
-## [CB Question Answers](https://docs.google.com/document/d/19P_NDrXZ_NFkkli_6NGwtEJNkyfgAPhw-AvfYoUE5iQ/edit?usp=sharing)
+### [Video](https://user-images.githubusercontent.com/89180494/155915919-f8ac501d-b33d-439d-ba4d-f182e6cb2883.mp4)
+### [CB Question Answers](https://docs.google.com/document/d/19P_NDrXZ_NFkkli_6NGwtEJNkyfgAPhw-AvfYoUE5iQ/edit?usp=sharing)
 
 ## Requirements 
 | Required Ideas  | Code Implementation |
