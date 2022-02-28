@@ -2,6 +2,8 @@
 ## Final Evaluation: 
 Our project will be a program that takes numbers in sequentially, and outputs the list back. If the user wishes so, the program will also output the mean, median, mode, and range of the list. The PBL feature is a website that has a replit embed of the above project.
 
+## [Video](https://github.com/sonakshibhalla/tri2_turtles.github.io/blob/main/Punnu%20CB%20Create%20Task%20Video.mp4)
+
 ## Requirements 
 | Required Ideas  | Code Implementation |
 | --------------- | ------------------- |
