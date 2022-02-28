@@ -4,12 +4,13 @@ Our project will be a program that takes numbers in sequentially, and outputs th
 ## Requirements 
 | Required Ideas  | Code Implementation |
 | --------------- | ------------------- |
-| Input (user input) | input() used in 3 if sections; "Add num?", "Which num?", & "See stats?" |
-| Collection Type | a blank list is created at the start of the program, in which the sequencing sections add numbers in based off of user input. |
-| Procedure/Function | def OR to replace clunkiness of multiple checks in if conditional |
-| Sequencing | if elif else statements to input() |
-| Selection | try except statements to int(input()) |
-| Iteration | for loop to print list as a sequence of numbers (no brackets or commas) |
+| Input (user input) | input() used in 3 sequence sections; "Add num?", "Which num?", & "See stats?" |
+| Collection Type | a blank list (numList) is created at the start of the program. The sequencing sections add numbers into numList based off of user input. |
+| Procedure/Function | def OR created at the start of the program to replace clunkiness of multiple checks in sequencing conditionals |
+| Sequencing | if-elif-else statements (sequence section) to input() |
+| Selection | if-elif-else statements (sequence section) & try: except: statements for int(input()) |
+| Iteration | for loop (for x in numList) to print numList as a sequence of numbers (no brackets or commas) |
+| Output | List: num1 num2 num3 etc.; Mean: num; Median: num; Mode: num; & Range: num
 
 ## Links:
 ### [Repl](https://replit.com/@LordPotashmallo/CBCreateTask)
