@@ -11,8 +11,10 @@ Our project will be a program that takes numbers in sequentially, and outputs th
 | Selection | try except statements to int(input()) |
 | Iteration | for loop to print list as a sequence of numbers (no brackets or commas) |
 
-## [Code for Create Task Project](https://github.com/sonakshibhalla/tri2_turtles.github.io/commit/374fcb1c7469dcdf719072bddeaef3d168ea2c90):
-## [Repl for Create Task Project](https://replit.com/@LordPotashmallo/CBCreateTask)
+## Links:
+### [Repl](https://replit.com/@LordPotashmallo/CBCreateTask)
+### [Code:](https://github.com/sonakshibhalla/tri2_turtles.github.io/commit/374fcb1c7469dcdf719072bddeaef3d168ea2c90)
+
 ```{python}
 from statistics import *
 
