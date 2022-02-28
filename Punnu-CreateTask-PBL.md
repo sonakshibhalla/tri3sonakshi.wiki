@@ -3,6 +3,7 @@ Our project will be a program that takes numbers in sequentially, and outputs th
 
 ## Requirements 
 | Required Ideas  | Code Implementation |
+| --------------- | ------------------- |
 | User Input | input() used in 3 if sections; "Add num?", "Which num?", & "See stats?" |
 | Collection Type | a blank list is created at the start of the program, in which the sequencing sections add numbers in based off of user input. |
 | Procedure/Function | def OR to replace clunkiness of multiple checks in if conditional |
