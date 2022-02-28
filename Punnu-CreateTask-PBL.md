@@ -2,7 +2,9 @@
 ## Final Evaluation: 
 Our project will be a program that takes numbers in sequentially, and outputs the list back. If the user wishes so, the program will also output the mean, median, mode, and range of the list. The PBL feature is a website that has a replit embed of the above project.
 ## Video:
-https://user-images.githubusercontent.com/89180494/155915834-519a46bb-3de7-4885-a058-0d6e46fba44a.mp4
+
+https://user-images.githubusercontent.com/89180494/155915919-f8ac501d-b33d-439d-ba4d-f182e6cb2883.mp4
+
 
 ## Requirements 
 | Required Ideas  | Code Implementation |
