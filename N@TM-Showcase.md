@@ -5,6 +5,7 @@
 I can make websites like I did in class with my group, spreading helpful information. Creating one webstie that links to a bunch of other sites, articles, blogs, etc, creates a good starting point for people who want to improve themselves. For myself, I can create (or use existing ones) programs that help organize my schedule. One that i thought of right now is a program that takes input on how many class slots you have, which classes you are taking, and checks whether or not they meet the total you need. Google has a myriad of different apps online that help day-to-day life as well, like Google Calendar.
 
 ### Khushi
+With Tech I can improve mine or others education by providing more awareness of the resources and the information that we seek. Adding on, blinding supporting a statement or side without correct evaluation needs to be addressed. For example, when the Russian-Ukraine conflict had begun a few weeks ago, some GenZ and other people had started to make videos and other technical content that showed them joking about the suffering of the Ukrainian people. Also, the jokes had shown that a few people had made jokes about a potential World War 3 starting. This shows that they either didn’t have enough education to know what they are doing is wrong or they didn’t care about what impact they would made in the digital world. The truth is that today’s tech world includes everyone who uses technology to be mentally aware of their impact while networking. Just how we wouldn’t say certain things in-person, we shouldn’t say insensitive things when we are virtually interacting with others. 
 
 ### Shreya
 
@@ -26,6 +27,13 @@ I can make websites like I did in class with my group, spreading helpful informa
 <img src="https://user-images.githubusercontent.com/89180494/156456359-89d2d5bc-b56b-4ca2-98a2-014bbd363f76.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156456366-01aab2d3-2680-462b-8279-d8fb6ded9915.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156456367-d459596a-dcc5-4be4-bf17-b05a924cd74f.jpg" height="200">
+
+
+<img src="https://user-images.githubusercontent.com/89240973/156457687-1fe1ba47-29d0-48f5-9768-a14cc008fe9b.jpg" height="200">
+<img src="https://user-images.githubusercontent.com/89240973/156457691-5d64cb85-7340-4fad-8aa8-152e2a635628.jpg" height="200">
+<img src="https://user-images.githubusercontent.com/89240973/156457704-eec65f84-60cc-4715-9d56-597090302df5.jpg" height="200">
+<img src="https://user-images.githubusercontent.com/89240973/156457716-06eb2a6c-35bc-4b62-afde-491d7b419ef8.jpg" height="200">
+<img src="https://user-images.githubusercontent.com/89240973/156457723-403d5874-29ac-49ba-b185-0a56ea534ed9.jpg" height="200">
 
 ### from presentation:
 <img src="https://user-images.githubusercontent.com/89180494/156454905-66a88431-e6fb-4725-ac33-915b466d478b.jpg" height="200">
