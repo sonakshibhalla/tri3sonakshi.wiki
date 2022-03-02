@@ -1,9 +1,9 @@
 # Pictures 
 
 ## from walking around:
-<img src="https://user-images.githubusercontent.com/89180494/156454895-771edf59-ef65-481e-8913-f554e948aab1.jpg" width="100">
-<img src="https://user-images.githubusercontent.com/89180494/156454902-8a522f04-d9c5-4a86-901c-71cb7fcc1c76.jpg" width="100">
-<img src="https://user-images.githubusercontent.com/89180494/156454903-48b6b8bd-7764-43f5-8f55-4b9ce89780b9.jpg" width="100">
+<img src="https://user-images.githubusercontent.com/89180494/156454895-771edf59-ef65-481e-8913-f554e948aab1.jpg" height="200">
+<img src="https://user-images.githubusercontent.com/89180494/156454902-8a522f04-d9c5-4a86-901c-71cb7fcc1c76.jpg" height="200">
+<img src="https://user-images.githubusercontent.com/89180494/156454903-48b6b8bd-7764-43f5-8f55-4b9ce89780b9.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156454915-faa718ab-d478-4341-b980-ee7ad5870e87.jpg" width="100">
 <img src="https://user-images.githubusercontent.com/89180494/156454918-dfd16807-4737-47e3-86f5-b8b0ff22914b.jpg" width="100">
 <img src="https://user-images.githubusercontent.com/89180494/156454919-94ec9e4f-d5db-4414-9982-f30ed075b3d5.jpg" width="100">
