@@ -1,10 +1,11 @@
 Pictures from walking around:
-
-Pictures from presentation:
-
 ![20220302_123649](https://user-images.githubusercontent.com/89180494/156454895-771edf59-ef65-481e-8913-f554e948aab1.jpg)
 ![20220302_123738](https://user-images.githubusercontent.com/89180494/156454902-8a522f04-d9c5-4a86-901c-71cb7fcc1c76.jpg)
 ![20220302_124044](https://user-images.githubusercontent.com/89180494/156454903-48b6b8bd-7764-43f5-8f55-4b9ce89780b9.jpg)
+
+Pictures from presentation:
+
+
 ![20220302_122454](https://user-images.githubusercontent.com/89180494/156454905-66a88431-e6fb-4725-ac33-915b466d478b.jpg)
 ![20220302_122615](https://user-images.githubusercontent.com/89180494/156454907-d71e8ede-f7b2-4f57-911b-7fdc70bee815.jpg)
 ![20220302_122620](https://user-images.githubusercontent.com/89180494/156454909-fc918af8-f667-4ae3-8188-b6d2cc6c0327.jpg)
