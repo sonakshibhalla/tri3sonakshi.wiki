@@ -22,14 +22,14 @@ I can make websites like I did in class with my group, spreading helpful informa
 <img src="https://user-images.githubusercontent.com/89180494/156454919-94ec9e4f-d5db-4414-9982-f30ed075b3d5.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156454922-d42c15ee-449b-4837-a1ce-8da1431b739a.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156454927-1b97ae32-68a5-43d5-b0cd-fb4e69c361fd.jpg" height="200">
-
-### from presentation:
-<img src="https://user-images.githubusercontent.com/89180494/156454905-66a88431-e6fb-4725-ac33-915b466d478b.jpg" height="200">
-<img src="https://user-images.githubusercontent.com/89180494/156454907-d71e8ede-f7b2-4f57-911b-7fdc70bee815.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156456354-964e60cb-0559-4b3d-98c4-51c8b2a6df68.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156456359-89d2d5bc-b56b-4ca2-98a2-014bbd363f76.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156456366-01aab2d3-2680-462b-8279-d8fb6ded9915.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156456367-d459596a-dcc5-4be4-bf17-b05a924cd74f.jpg" height="200">
+
+### from presentation:
+<img src="https://user-images.githubusercontent.com/89180494/156454905-66a88431-e6fb-4725-ac33-915b466d478b.jpg" height="200">
+<img src="https://user-images.githubusercontent.com/89180494/156454907-d71e8ede-f7b2-4f57-911b-7fdc70bee815.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156454909-fc918af8-f667-4ae3-8188-b6d2cc6c0327.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156454911-336501e3-ca0e-4214-81a1-6c5eb4b5422b.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156454914-676fde80-233c-4fda-bf05-e6b8f1650814.jpg" height="200">
