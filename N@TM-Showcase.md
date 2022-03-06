@@ -36,6 +36,12 @@ I can use technology to improve mine and others education because technology is 
 <img src="https://user-images.githubusercontent.com/89240973/156457716-06eb2a6c-35bc-4b62-afde-491d7b419ef8.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89240973/156457723-403d5874-29ac-49ba-b185-0a56ea534ed9.jpg" height="200">
 
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/89224064/156940044-f6a08f15-8b0f-44c4-96f1-636c401be3d3.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/89224064/156940064-28139b7f-69a6-49e3-89a9-02fbc00cc5ed.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/89224064/156940076-1a69021d-7258-4bb3-8f5d-c74e65f1b7ee.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/89224064/156940093-e50c212b-9ca4-455b-a328-b40aae80aca1.png">
+
+
 ### from presentation:
 <img src="https://user-images.githubusercontent.com/89180494/156454905-66a88431-e6fb-4725-ac33-915b466d478b.jpg" height="200">
 <img src="https://user-images.githubusercontent.com/89180494/156454907-d71e8ede-f7b2-4f57-911b-7fdc70bee815.jpg" height="200">
