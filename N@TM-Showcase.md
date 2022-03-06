@@ -10,7 +10,7 @@ With Tech I can improve mine or others education by providing more awareness of 
 ### Shreya
 
 ### Sonakshi
-
+I can use technology to improve mine and others education because technology is a tool for spreading knowledge to those who may not be able to access it otherwise. Using the resources that are provided to us, we can create different virtual tools to help others that are not as privileged. In regards to my education, I can use technology to seek out and learn things that are not taught in school.  
 
 # Pictures 
 
