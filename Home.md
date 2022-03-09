@@ -1,7 +1,7 @@
 
 ## Sonakshi Individual
 
-# 5.1 & 5.2
+# 5.1 & 5.2 Notes
 
 Notes
 Beneficial and Harmful Effects
@@ -68,6 +68,12 @@ Safe Computing
 Risks to privacy
 * Federal government knows where you are
 * Google, facebook, and twitter gather more information
+
+# TPT Questions
+
+# Create Task Plan
+
+# Python Project
 
 
 
